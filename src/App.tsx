@@ -1,10 +1,8 @@
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { ToastContainer } from "react-toastify";
-import { AuthProvider } from "./adminPanel/features/authContext";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import ContactPage from "./pages/Contact";
-// import ServicesPage from "./pages/Services";
 import NotFoundPage from "./pages/NotFound";
 import { SiteLayout } from '@/components/SiteLayout'
 import MultiIplSkinBrighteningPage from "./pages/services/ipl";
@@ -21,7 +19,6 @@ import BodyTreatmentsPage from "./pages/services/body-massage";
 import PackagesSpecialOffersPage from "./pages/services/special-offers";
 import { useEffect } from "react";
 
-// import AdminBlogPage from "./adminPanel/pages/BlogForm";
 
 function ScrollToHashElement() {
     const { pathname, hash } = useLocation();
@@ -60,7 +57,6 @@ function App() {
                     <Route path="/" element={<Home />} />
                     <Route path="/about" element={<About />} />
                     <Route path="/contact" element={<ContactPage />} />
-                    {/* <Route path="/services/:slug" element={<ServicesPage />} /> */}
                     <Route path="/404" element={<NotFoundPage />} />
                     <Route path="*" element={<NotFoundPage />} />
                     <Route
